@@ -1,0 +1,18 @@
+////// Website ////////
+Responsive website on mobile 
+translate messages (signup, login, cart.php, validation) into arabic
+
+
+//////سؤال //////////////
+هل اغير العنوان لعربى (نيستوبيا و أدمن ) ؟
+
+////// Extra ///////
+add product and view in html website products page (also edit & delete)
+dark mode
+
+
+
+////////// انضف الفولدر من الفايلات الزيادة بعد لما اخلص البروجكت ////////////////
+
+المدينة تبقى محافظة 
+كلمة السر فى signup ال validation بالانجلش مش عربى

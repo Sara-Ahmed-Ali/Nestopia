@@ -1,0 +1,115 @@
+.home{
+    background-image: url(../imgs/1.jpg);
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    text-align: center;
+}
+ 
+.custom-alert {
+        position: fixed;
+        top: 77px;
+        left: 10px;
+        z-index: 9999;
+        min-width: 300px;
+        padding: 10px 15px;
+        font-size: 16px;
+        background-color: #d5edf0;
+        color: #000;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        opacity: 1;
+        transition: opacity 1s ease-out;
+}
+
+.custom-alert.fade-out {
+        opacity: 0;
+    }
+
+.home1{
+    background-color: rgba(0, 0,0, 0.2);
+    width: 100%;
+    height: 100%;
+    }
+
+.home2 h2::after{
+     content: "|";
+     animation-name: type;
+     animation-duration: 6s;
+     animation-iteration-count: infinite;
+    }   
+
+    @keyframes type{
+     0%{content: "|";}
+     7%{content: "N|";}
+     14%{content: "Ne|";} 
+     21%{content: "Nes|";}
+     28%{content: "Nest|";}
+     35%{content: "Nesto|";}
+     42%{content: "Nestop|";}
+     49%{content: "Nestopi|";}
+     56%{content: "Nestopia|";}
+     63%{content: "Nestopi|";}
+     70%{content: "Nestop|";}
+     77%{content: "Nesto|";}
+     84%{content: "Nest|";}
+     91%{content: "Nes|";}
+     95%{content: "Ne|";}
+     98%{content: "N|";}
+     100%{content:"|";}
+    }
+
+.logo{   
+    font-family: 'Playfair Display', serif;
+    color: #0e311f; 
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: black; 
+    padding-left:0.1px ;
+    font-size: 16px;
+}
+
+.navbar-nav .nav-item{
+    color: black;
+    margin-left: 73px;
+    padding-left:0.1px;
+    font-size: 17px;
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+    color: rgb(252, 218, 244) ; 
+}
+
+.navbar-nav .nav-item:hover {
+    color: rgb(252, 218, 244) ; 
+}
+
+.about h1{
+    font-size: 45px;
+    font-family:cursive;
+    margin-top: 27%;
+    margin-bottom: 50%;
+}
+
+.about h1::after{
+    content: "|";
+    animation-name: type;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+   }  
+
+.custom-hover {
+    transition: all 0.4s ease-in-out;
+}
+
+.custom-hover:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+    filter: brightness(80%); 
+}
+
+.custom-icon {
+    font-size: 13px;
+}
